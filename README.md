@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="images/intro-still.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/galactus299/galactus299/main/images/intro-still.svg">
     <img src="images/intro.svg" width="100%" alt="Hey, I'm Shayan. Full-stack engineer building SaaS products with Next.js and React Native. An F1 car drives past and knocks three footballs into the air.">
   </picture>
 </p>
@@ -15,7 +15,7 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="images/everest-still.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/galactus299/galactus299/main/images/everest-still.svg">
     <img src="images/everest.svg" width="100%" alt="A climber walks up Mount Everest, raising a flag at one camp for each of my projects.">
   </picture>
 </p>
@@ -33,7 +33,7 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="images/career-still.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/galactus299/galactus299/main/images/career-still.svg">
     <img src="images/career.svg" width="100%" alt="A race track with five stops: graduated in 2023, Logistiic, Boxverse AI, Gneffin (present) and Mepro.">
   </picture>
 </p>
