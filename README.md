@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://shayan-orcin.vercel.app"><img src="images/portfolio-button.svg" height="48" alt="See my portfolio"></a>
+  <a href="https://www.shayanbabar.com"><img src="images/portfolio-button.svg" height="48" alt="See my portfolio"></a>
   &nbsp;
   <a href="https://www.linkedin.com/in/shayan-babar-2012a916b/"><img src="images/linkedin-button.svg" height="48" alt="LinkedIn"></a>
 </p>
@@ -31,7 +31,9 @@
 
 ## In the garage
 
-- **Front end:** React, Next.js, TypeScript, Tailwind, shadcn/ui, Redux
-- **Back end:** Node.js, NestJS, PostgreSQL, Prisma, MongoDB, Python, Django
-- **Mobile:** React Native, Expo, Flutter
-- **Cloud and AI:** AWS, BigQuery, Stripe, Gemini, RAG, Vercel AI SDK
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/galactus299/galactus299/main/images/garage-still.svg">
+    <img src="images/garage.svg" width="100%" alt="Shayan's garage. Front end: React, Next.js, TypeScript, Tailwind, shadcn/ui, Redux. Back end: Node.js, NestJS, PostgreSQL, Prisma, MongoDB, Python, Django. Mobile: React Native, Expo, Flutter. Cloud and AI: AWS, BigQuery, Stripe, Gemini, RAG, Vercel AI SDK.">
+  </picture>
+</p>
