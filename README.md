@@ -24,8 +24,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/galactus299/galactus299/main/images/career-still.svg">
-    <img src="images/career.svg" width="100%" alt="A race track with four stops: graduated in 2023, Logistiic, Boxverse AI and Gneffin (present).">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/galactus299/galactus299/main/images/career-track-still.svg">
+    <img src="images/career-track.svg" width="100%" alt="A race track with four stops: graduated in 2023, Logistiic, Boxverse AI and Gneffin (present).">
   </picture>
 </p>
 
