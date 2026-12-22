@@ -145,6 +145,9 @@ def main():
     output = pathlib.Path(sys.argv[1])
     output.mkdir(parents=True, exist_ok=True)
     calendar = fetch_calendar(os.environ["GITHUB_LOGIN"], os.environ["GITHUB_TOKEN"])
+    if calendar["totalContributions"] == 0:
+        # A private profile can hide the numbers. Stopping here keeps the last good picture online.
+        raise SystemExit("GitHub returned no contributions, so the picture was not updated.")
     (output / "commits.svg").write_text(draw(calendar, animated=True))
     (output / "commits-still.svg").write_text(draw(calendar, animated=False))
     print(f"Drew {calendar['totalContributions']} contributions")
