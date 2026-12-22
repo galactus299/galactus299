@@ -11,30 +11,21 @@
   <a href="https://www.linkedin.com/in/shayan-babar-2012a916b/"><img src="images/linkedin-button.svg" height="48" alt="LinkedIn"></a>
 </p>
 
-## The climb so far
+## Commit history
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/galactus299/galactus299/main/images/everest-still.svg">
-    <img src="images/everest.svg" width="100%" alt="A climber walks up Mount Everest, raising a flag at one camp for each of my projects.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/galactus299/galactus299/output/commits-still.svg">
+    <img src="https://raw.githubusercontent.com/galactus299/galactus299/output/commits.svg" width="100%" alt="A calendar of my GitHub contributions over the last year, updated every day. An F1 car drives underneath, pushing a football.">
   </picture>
 </p>
-
-| Camp | Project | What it is |
-|---|---|---|
-| Summit | [Discover Leads with AI](https://my-leads-khaki.vercel.app/) | Point anywhere on the map and it finds local businesses to contact |
-| Camp 4 | [MePro AI](https://www.mepro.ai/) | Practice management for therapists and clinics. I led full-stack development |
-| Camp 3 | [Z Buddy](https://apps.apple.com/us/app/z-buddy/id6762202931) | A neighbourhood app for Zeeburgereiland in Amsterdam. I built it from the UI to the backend and started the team |
-| Camp 2 | [Mervin](https://www.mervin-ai.com/) | Three AI agents for advertising teams |
-| Camp 1 | [Compoose](https://www.compoose.com/en) | A collaborative writing app with AI-assisted writing |
-| Base Camp | [M-Insight](https://app.mdigi.net/) | Visitor data and push notifications for e-commerce teams |
 
 ## Career laps
 
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/galactus299/galactus299/main/images/career-still.svg">
-    <img src="images/career.svg" width="100%" alt="A race track with five stops: graduated in 2023, Logistiic, Boxverse AI, Gneffin (present) and Mepro.">
+    <img src="images/career.svg" width="100%" alt="A race track with four stops: graduated in 2023, Logistiic, Boxverse AI and Gneffin (present).">
   </picture>
 </p>
 
